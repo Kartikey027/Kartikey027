@@ -2,6 +2,8 @@
 
 ### Software Engineer | Backend Development | AI/ML
 
+[![Open my interactive portfolio at kartikey027.vercel.app](./assets/portfolio-terminal.svg)](https://kartikey027.vercel.app/)
+
 I'm a Computer Science undergraduate who enjoys building software that solves practical problems.
 
 My primary focus is **Java backend engineering**, designing REST APIs, building secure applications, and understanding how reliable systems work under the hood. I'm also exploring AI/ML engineering, particularly LLM-powered applications and retrieval-augmented generation.
@@ -123,6 +125,7 @@ A RESTful blogging platform with secure authentication and content management.
 
 I'm always interested in discussing software engineering, backend architecture, interesting projects and opportunities to collaborate.
 
+- **Portfolio:** [kartikey027.vercel.app](https://kartikey027.vercel.app/)
 - **LinkedIn:** [Kartikey Saxena](https://www.linkedin.com/in/kartikey-saxena-b16193290/)
 - **GitHub:** [@Kartikey027](https://github.com/Kartikey027)
 - **Email:** saxenakartikey208@gmail.com
